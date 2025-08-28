@@ -5,12 +5,12 @@
 }
 
 body{
-    background-color: #f4f4f2;
+    background-color: #547980;
 }
 
 .cabeca{
     width: 100%;
-    background-color: #5b88a5 ;
+    background-color: #547980 ;
     display: flex;
     justify-content: space-between;
     padding: 10px;
@@ -23,7 +23,7 @@ h1{
 
 .nome{
     color: white;
-    background-color: #33434f ;
+    background-color: #594F4F ;
     border-radius: 10px;
     padding: 10px;
 }
@@ -45,10 +45,16 @@ h1{
 
 main{
     color: #243A69;
-    background-color: #d4cdc5;
+    background-color: #45ada8;
     padding: 20px 20px;
     margin: 30px;
-    min-width: 600px;
+    width: 400px;
+    height: 250px;
+    border: solid ;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .login{ 
