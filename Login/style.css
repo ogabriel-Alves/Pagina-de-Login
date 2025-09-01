@@ -5,16 +5,17 @@
 }
 
 body{
-    background-color: #547980;
+    background-color:#594F4F;
 }
 
 .cabeca{
     width: 100%;
-    background-color: #547980 ;
+    background-color: #594F4F ;
     display: flex;
     justify-content: space-between;
-    padding: 10px;
+    padding: 1px;
     align-items: center;
+    border-bottom: solid 1px white;
 }
 
 h1{
@@ -30,38 +31,65 @@ h1{
 
 .menu li a {
     color: white;
+    background-color:rgba(0, 0, 0, 0.1);
     text-decoration: none;
     text-align: center;
     font-size: 25px;
-}
-
-.menu li{
-    background-color: #33434f;
-    text-align: right;
-    display: inline-block;
-    padding: 10px;
+    display: block;
+    padding: 5px;
+    border: solid 1px white;
     border-radius: 10px;
 }
 
-main{
+.menu li{
+    text-align: right;
+    display: inline-block;
+    letter-spacing: 1px;
+}
+
+.menu a:hover{
+    background-color:rgba(0, 0, 0, 0.5);
+}
+
+.conteiner1{
+    display: flex;
+    justify-content: center;
+}
+
+.conteiner2{
     color: #243A69;
-    background-color: #45ada8;
+    background-color:  #547980;
     padding: 20px 20px;
     margin: 30px;
     width: 400px;
     height: 250px;
     border: solid ;
     border-radius: 10px;
+    border: solid 1px white;
     display: flex;
-    justify-content: center;
     align-items: center;
+    flex-direction: column;
 }
 
-.login{ 
+.conteiner2 div{ 
+   display: block;
+   margin: 16px;
+}
+
+.conteiner2 h2{
+    background-color: #f4f4f2;
+    border-radius: 10px;
+    width: 250px;
     text-align: center;
 }
 
-.login h2{
-    background-color: #f4f4f2;
+.conteiner2 input {
+    background-color: rgba(0, 0, 0, 0.6);
     border-radius: 10px;
+    padding: 3px;
+}
+
+.conteiner2 button {
+    width: 100px;
+
 }
